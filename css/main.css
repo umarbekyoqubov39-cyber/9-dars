@@ -1,0 +1,323 @@
+/* josefin-sans-100 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 100;
+  src: url('../fonts/josefin-sans-v34-latin-100.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-100italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: italic;
+  font-weight: 100;
+  src: url('../fonts/josefin-sans-v34-latin-100italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/josefin-sans-v34-latin-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-200italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: italic;
+  font-weight: 200;
+  src: url('../fonts/josefin-sans-v34-latin-200italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/josefin-sans-v34-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-300italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: italic;
+  font-weight: 300;
+  src: url('../fonts/josefin-sans-v34-latin-300italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/josefin-sans-v34-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/josefin-sans-v34-latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/josefin-sans-v34-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-500italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: italic;
+  font-weight: 500;
+  src: url('../fonts/josefin-sans-v34-latin-500italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/josefin-sans-v34-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-600italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: italic;
+  font-weight: 600;
+  src: url('../fonts/josefin-sans-v34-latin-600italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/josefin-sans-v34-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* josefin-sans-700italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Josefin Sans';
+  font-style: italic;
+  font-weight: 700;
+  src: url('../fonts/josefin-sans-v34-latin-700italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+input {
+  outline: none;
+}
+
+button {
+  border: none;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  display: flex;
+  
+  align-items: center;
+
+  
+
+}
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 30px;
+}
+.macet {
+  display: flex;
+width: 1440px;
+}
+.content {
+
+  width: 720px;
+  background-image: linear-gradient(to right,#FFF1F1,#FFFFFF);
+}
+.logo {
+    padding: 50px 0px 0px 90px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 136px;
+}
+.logo-name {
+  
+}
+.informations {
+}
+.title {
+    font-family: 'Josefin Sans';
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 71px;
+    margin-bottom: 32px;
+
+     padding: 0px 0px 0px 90px;
+}
+.unique {
+  color: #CE9898;
+      font-family: 'Josefin Sans';
+    font-weight: 300;
+    font-size: 64px;
+    line-height: 64px;
+
+}
+.title-text {
+      font-family: 'Josefin Sans';
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      padding: 0px 0px 0px 90px;
+      color: #CE9898;
+      margin-bottom: 40px;
+}
+
+.fa-angle-right {
+  color: white;
+  background-color: #C66E6E3F;
+  position: absolute;
+  right: 260px;
+  bottom: 16px;
+  border: 1px solid white;
+  border-radius: 28px;
+  padding: 20px 40px;
+}
+.fa-angle-right:hover{
+  cursor: pointer;
+  transform: scale(1.1);
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.input-text {
+  color: #F96464;
+}
+.women{
+  display: none;
+}
+.img{
+  width: 720px;
+}
+form{
+  position: relative;
+       padding: 0px 0px 0px 90px;
+}
+input{
+
+    margin-bottom: 5px;
+  padding: 15px 128px 13px 32px;
+  border: 2px solid #F96464;
+  border-radius: 28px;
+}
+@media(max-width:1466px){
+  .container{
+    max-width: 1000px;
+    
+
+  }
+  .img{
+    width: 500px;
+  }
+  .content{
+    width: 500px;
+    padding-left: 20px;
+  }
+  .fa-angle-right {
+  color: white;
+  background-color: #C66E6E3F;
+  position: absolute;
+  right: 5px;
+  bottom: 16px;
+  border: 1px solid white;
+  border-radius: 28px;
+  padding: 20px 40px;
+}
+.title {
+    font-family: 'Josefin Sans';
+    font-weight: 600;
+    font-size: 50px;
+    line-height: 71px;
+    margin-bottom: 32px;
+
+     padding: 0px 0px 0px 90px;
+}
+.unique {
+  color: #CE9898;
+      font-family: 'Josefin Sans';
+    font-weight: 300;
+    font-size: 40px;
+    line-height: 64px;
+
+}
+.title-text {
+      font-family: 'Josefin Sans';
+      font-weight: 400;
+      font-size: 10px;
+      line-height: 28px;
+      padding: 0px 0px 0px 90px;
+      color: #CE9898;
+      margin-bottom: 40px;
+}
+
+}
+@media(max-width:1200px){
+  .logo{
+       padding-left: 10px;
+    margin-bottom: 30px;
+  }
+  .macet{
+    flex-direction: column;
+    align-items: center;
+  }
+  .container{
+    max-width: 375px;
+  }
+  .img{
+    display: none;
+  }
+      .women{
+        display: block;
+      }
+  .title{
+    text-align: center;
+    padding-left: 10px;
+
+  }
+  .title-text{
+     font-size: 16px;
+    padding-left: 10px;
+  }
+  form{
+    padding-left: 10px;
+  }
+  .content{
+    background-image: linear-gradient(to right,#FFF4F4);
+    width: 400px;
+  }
+}
